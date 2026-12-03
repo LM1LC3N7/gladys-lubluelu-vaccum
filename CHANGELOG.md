@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.3.4] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -47,7 +49,8 @@ the notes of the version's GitHub Release.
 The releases before this file was started are described by their GitHub
 Releases.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-lubluelu-vaccum/compare/v0.3.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-lubluelu-vaccum/compare/v0.3.4...HEAD
+[0.3.4]: https://github.com/LM1LC3N7/gladys-lubluelu-vaccum/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/LM1LC3N7/gladys-lubluelu-vaccum/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/LM1LC3N7/gladys-lubluelu-vaccum/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/LM1LC3N7/gladys-lubluelu-vaccum/releases/tag/v0.3.1
