@@ -219,3 +219,5 @@ intégration peut contourner.
   schéma brut récupéré depuis Tuya.
 - L'intégration journalise tout ce qu'elle fait : consultez les logs de l'intégration depuis
   l'interface Gladys (ou `docker logs` sur l'hôte) avec `LOG_LEVEL=debug` pour le détail complet.
+
+Lubluelu et son logo sont des marques de leur titulaire, tout comme Tuya et Smart Life. Cette intégration est non officielle, sans lien avec Lubluelu, Tuya ni Smart Life, ni approuvée par eux.

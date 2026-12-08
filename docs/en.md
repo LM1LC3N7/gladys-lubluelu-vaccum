@@ -200,3 +200,5 @@ firmware, not something this integration can work around.
   integration logs (`LOG_LEVEL=debug`) for the raw schema fetched from Tuya.
 - The integration logs everything it does: check the integration logs from the Gladys UI (or
   `docker logs` on the host) with `LOG_LEVEL=debug` for the full detail.
+
+Lubluelu and its logo are trademarks of their respective owner, as are Tuya and Smart Life. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lubluelu, Tuya or Smart Life.

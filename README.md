@@ -379,3 +379,5 @@ and read the integration logs to confirm or correct any of the above — reports
 ## License
 
 Apache-2.0
+
+Lubluelu and its logo are trademarks of their respective owner, as are Tuya and Smart Life. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lubluelu, Tuya or Smart Life.

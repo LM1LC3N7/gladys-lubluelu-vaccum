@@ -34,3 +34,4 @@ From review r3 (2026-11-05, approved), minor:
   swapped the SDK's `token_info`.
 - The root-handler test assumes a single handler (true under unittest, not
   pytest).
+- 2026-12-08 — Logo: not found; https://www.lubluelu.com answers 403 to curl (not worked around), WebFetch shows a text-only header wordmark and a footer without legal entity or logo clause; holder not readable: "their respective owner". No THIRD_PARTY_NOTICES.md in this repo.
