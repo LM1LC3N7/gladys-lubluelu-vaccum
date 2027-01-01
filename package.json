@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@gladysassistant/integration-sdk": "^0.16.1",
-    "tuyapi": "^7.7.1"
+    "tuyapi": "^7.7.2"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
